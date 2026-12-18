@@ -1,0 +1,31 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Datasets (NOT tracked in Git — see README.md for official NREL download sources)
+data/
+*.npz
+*.npy
+*.csv
+*.zip
+*.gz
+*.tar
+*.h5
+*.parquet
+
+# Training runs, checkpoints & logs
+runs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.log
